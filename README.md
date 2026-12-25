@@ -6,6 +6,8 @@
 
 # Visiting and NID Card Cropping System using YOLOv8 🎯
 
+> **Credit:** This is not my original work. Copyright belongs to Asif Pervez (AsifPervez0). The code comes from [polok-dev98/Visiting_NID_CardCropping_system_YoloV8](https://github.com/polok-dev98/Visiting_NID_CardCropping_system_YoloV8). MIT License, see [LICENSE.txt](LICENSE.txt).
+
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-2.3%2B-lightgrey)](https://flask.palletsprojects.com/)
